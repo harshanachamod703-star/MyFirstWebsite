@@ -6,57 +6,88 @@ body {
     text-align: center;
 }
 
-
 nav {
-    background-color: #222;
+    background-color: #000;
     padding: 20px;
+    position: sticky;
+    top: 0;
 }
-
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 15px;
+    margin: 0 15px;
     font-size: 18px;
 }
-
 
 nav a:hover {
     color: orange;
 }
 
-
-section {
-    padding: 50px 20px;
+#home {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
 }
-
 
 h1 {
     font-size: 45px;
     color: orange;
 }
 
-
 h2 {
     color: orange;
 }
 
+p {
+    font-size: 18px;
+}
 
 button {
     background-color: orange;
     color: black;
     border: none;
     padding: 12px 25px;
-    border-radius: 20px;
-    font-size: 18px;
+    border-radius: 25px;
+    font-size: 16px;
     cursor: pointer;
+    transition: 0.3s;
 }
 
-
 button:hover {
+    transform: scale(1.05);
     background-color: white;
 }
 
+.profile {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid orange;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #222;
+    padding: 25px;
+    width: 200px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
 
 form {
     max-width: 400px;
@@ -66,27 +97,27 @@ form {
     gap: 15px;
 }
 
-
-input, textarea {
+input,
+textarea {
     padding: 12px;
     border-radius: 10px;
     border: none;
     font-size: 16px;
 }
 
-
 textarea {
     height: 120px;
 }
-.profile {
-    width: 200px;
-    height: 200px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 5px solid orange;
+
+footer {
+    background-color: #222;
+    padding: 20px;
+    margin-top: 30px;
 }
+
 section {
-    animation: fadeIn 1.5s ease;
+    padding: 50px 20px;
+    animation: fadeIn 1s ease;
 }
 
 @keyframes fadeIn {
@@ -99,30 +130,4 @@ section {
         opacity: 1;
         transform: translateY(0);
     }
-}
-.cards {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-
-.card {
-    background-color: #222;
-    padding: 25px;
-    width: 200px;
-    border-radius: 15px;
-}
-
-
-.card:hover {
-    transform: translateY(-10px);
-    transition: 0.3s;
-}
-footer {
-    background-color: #222;
-    padding: 20px;
-    margin-top: 30px;
-    color: white;
 }
