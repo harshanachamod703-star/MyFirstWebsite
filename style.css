@@ -1,0 +1,128 @@
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+
+nav {
+    background-color: #222;
+    padding: 20px;
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+
+nav a:hover {
+    color: orange;
+}
+
+
+section {
+    padding: 50px 20px;
+}
+
+
+h1 {
+    font-size: 45px;
+    color: orange;
+}
+
+
+h2 {
+    color: orange;
+}
+
+
+button {
+    background-color: orange;
+    color: black;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+button:hover {
+    background-color: white;
+}
+
+
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+input, textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+
+
+textarea {
+    height: 120px;
+}
+.profile {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid orange;
+}
+section {
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+.card {
+    background-color: #222;
+    padding: 25px;
+    width: 200px;
+    border-radius: 15px;
+}
+
+
+.card:hover {
+    transform: translateY(-10px);
+    transition: 0.3s;
+}
+footer {
+    background-color: #222;
+    padding: 20px;
+    margin-top: 30px;
+    color: white;
+}
